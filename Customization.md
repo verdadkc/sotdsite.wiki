@@ -31,7 +31,8 @@ For now try it on the test site: https://devsotd.nfshost.com/?order=RbLPM
 Another example. Suppose you are a minimalist: razor, brush, and lather suffice for you. Then maybe you want https://sotd.fun/?order=RBL, or 
 https://devsotd.nfshost.com/?order=RLb if using the test site.
 
-Perhaps it is worth noting that if you want to specify order this way it would be tedious to type that stuff out every time. Just bookmark it.
+If you want to specify order this way it would be tedious to type the order parameter every time. Just bookmark it and you're good. 
+
 
 
 
