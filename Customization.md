@@ -26,7 +26,7 @@ The way you pass that choice to the site is to use the url https://sotd.fun/?ord
 
 Another example. Suppose you are a minimalist: razor, brush, and lather suffice for you. Then maybe you want https://sotd.fun/?order=RBL.
 
-## Choose whether to display the date
+## Choosing whether to display the date
 If you want your sotd post to display a date, you can specify this via another url parameter. You have two choices, as below.
 
 * https://sotd.fun/?date=D
