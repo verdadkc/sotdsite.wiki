@@ -1,3 +1,5 @@
-Welcome to the sotdsite wiki!  
+Welcome to the sotd.fun development wiki.
 
-It's early in the life of this project, have not yet had time to add much, but it is coming.
+[How to customize](Customization.md)
+
+
