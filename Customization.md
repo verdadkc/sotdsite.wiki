@@ -4,7 +4,7 @@ The sotd.fun (SF) site is an exercise in designing a user workflow. Different us
 
 A common way websites do this is to have users authenticate with the site. The site then stores user preferences by userID, generally in a database. This makes sense for large commercial sites, but it would be egregiously complicated and expensive to for a hobby site such as SF. Fortunately there is another way: url parameters and browser bookmarks.
 
-## A specific illustration
+## Customize order of presentation 
 
 The SF site presents the user with a sequence of choices among shaving product categories. In the initial release, SF choose a particular fixed order.  Some users asked whether a different order might be possible.  That seemed like an excellent idea. Done.
 
@@ -26,6 +26,21 @@ The way you pass that choice to the site is to use the url https://sotd.fun/?ord
 
 Another example. Suppose you are a minimalist: razor, brush, and lather suffice for you. Then maybe you want https://sotd.fun/?order=RBL.
 
-It would be tedious to have to type the order parameter every time. Just bookmark it and you're good.
+## Choose whether to display the date
+If you want your sotd post to display a date, you can specify this via another url parameter. You have two choices, as below.
 
-Play around with forming your own order strings, you won't break anything.
+* https://sotd.fun/?date=D
+* https://sotd.fun/?date=d
+
+The uppercase D gives a long form date, for example 'Wed Feb 08 2023'.
+The lowercase d gives a short form date, say '2/8/2023'
+
+Date presentation is opt-in. Absence of a valid date parameter defaults to not displaying a date.
+
+## Syntax for passing multiple url parameters.
+A question mark begins the query string, pairs of the form parm=value are separated by '&' symbols. For example
+
+* https://sotd.fun/?date=d&order=RbLB
+
+It would be tedious to have to type the url parameters every time you visit sotd.fun, but there is no need to do so. Just bookmark the url including the parameters and you're good.
+
