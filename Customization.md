@@ -4,7 +4,7 @@ The sotd.fun (SF) site is an exercise in designing a user workflow. Different us
 
 A common way websites do this is to have users authenticate with the site. The site then stores user preferences by userID, generally in a database. This makes sense for large commercial sites, but it would be egregiously complicated and expensive to for a hobby site such as SF. Fortunately there is another way: url parameters and browser bookmarks.
 
-## Customize order of presentation 
+## Customizing order of presentation 
 
 The SF site presents the user with a sequence of choices among shaving product categories. In the initial release, SF choose a particular fixed order.  Some users asked whether a different order might be possible.  That seemed like an excellent idea. Done.
 
@@ -38,9 +38,10 @@ The lowercase d gives a short form date, say '2/8/2023'
 Date presentation is opt-in. Absence of a valid date parameter defaults to not displaying a date.
 
 ## Syntax for passing multiple url parameters.
-A question mark begins the query string, pairs of the form parm=value are separated by '&' symbols. For example
+A question mark begins the query string, pairs of the form parm=value are separated by '&' symbols. For example, suppose you want to control order of presentation and also display a date:
 
 * https://sotd.fun/?date=d&order=RbLB
 
+## Saving your preferences
 It would be tedious to have to type the url parameters every time you visit sotd.fun, but there is no need to do so. Just bookmark the url including the parameters and you're good.
 
