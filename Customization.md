@@ -14,11 +14,11 @@ The site contemplates various product categories. We represent each by a single 
 
 * B designates brush
 * b designates blade
-* F designates fragrance (only on dev/test site so far)
+* F designates fragrance
 * L designates lather
 * M designates 'moar postshave'
 * P designates postshave
-* p designates prep (only on dev/test site so far)
+* p designates prep
 * R designates razor
 
 Notice that uppercase vs lowercase matters.
