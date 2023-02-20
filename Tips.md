@@ -1,4 +1,4 @@
-##Usage Tips
+## Usage Tips
 
 The main bit of advice is that if you find yourself scrolling through long
 search results then you are doing it wrong. Instead of scrolling you should
