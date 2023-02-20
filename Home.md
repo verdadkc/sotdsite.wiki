@@ -12,7 +12,7 @@ of the site:
 
 Some users (the author is one) are creatures of consistent habit. To such users I
 recommend the original flavor, which presents
-a workflow intended to ruthlessy minimize keystrokes and button pushes.
+a workflow intended to ruthlessly minimize keystrokes and button pushes.
 If you go this route, be sure to check out the customization page.
 
 By way of contrast, some other users vary their shave setup in unpredictable ways
